@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Sean — Official Music Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-logo">Jay <span>Sean</span></div>
+        <ul class="nav-links">
+            <li><a href="#recommendations-section">Music</a></li>
+            <li><a href="#artist-section">About</a></li>
+            <li><a href="#controls-section">Your Profile</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Official Music Platform</p>
+            <h1 class="hero-title">Jay<br><em>Sean</em></h1>
+            <p class="hero-subtitle">
+                Discover the music that defined a generation. Personalised recommendations, powered by intelligent feature flags.
+            </p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" onclick="loadRecommendations()">Get Recommendations</button>
+                <button class="btn btn-outline" onclick="loadExperiment()">Test the JS Experiment</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN -->
+    <main class="main">
+        
+        <!-- CONTROLS -->
+        <section id="controls-section" style="margin-top: 64px; margin-bottom: 48px;">
+            <!-- RECOMMENDER TITLE -->
+            <div class="recommender-title">
+                <p class="recommender-title-eyebrow">Powered by LaunchDarkly</p>
+                <h1 class="recommender-title-main">The NSJS Recommender</h1>
+                <p class="recommender-title-subtitle">The Nikash Shanbhag Jay Sean Recommender: Intelligent music discovery through feature flags and experiments</p>
+            </div>
+
+            <div class="user-panel">
+                <p class="user-panel-title">Your Profile</p>
+                <div class="user-panel-fields">
+                    <div class="field-group">
+                        <label for="userId">User ID</label>
+                        <input type="text" id="userId" value="JaySeanLDfan">
+                    </div>
+                    <div class="field-group">
+                        <label for="userEmail">Email</label>
+                        <input type="email" id="userEmail" placeholder="Optional">
+                    </div>
+                    <div class="field-group">
+                        <label for="region">Region</label>
+            <select id="region">
+                            <option value="US">United States</option>
+                            <option value="UK">United Kingdom</option>
+                <option value="IN">India</option>
+            </select>
+                    </div>
+                </div>
+                <div class="panel-actions">
+                    <button class="btn btn-primary" onclick="loadFeatures()">Refresh Flags</button>
+                    <button class="btn btn-ghost" onclick="loadRecommendations()">Get Recommendations</button>
+                    <button class="btn btn-ghost" onclick="loadExperiment()">Run Experiment</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FLAG STATUS -->
+        <div id="featureStatus" class="flag-bar">
+            <span class="flag-bar-label">Active Flags</span>
+        </div>
+
+        <!-- RECOMMENDATIONS -->
+        <section id="recommendations-section">
+            <div class="section-header">
+                <h2 class="section-title">Recommended for You</h2>
+                <span class="section-label" id="recommendationsLabel">—</span>
+            </div>
+
+            <div id="algoStrip" class="algo-strip">
+                <span class="algo-label">Algorithm</span>
+                <span class="algo-value" id="algoValue">—</span>
+            </div>
+
+            <div class="tracklist-header">
+                <span>#</span>
+                <span>Title</span>
+                <span class="col-genre">Genre</span>
+                <span class="col-score">Popularity</span>
+                <span></span>
+    </div>
+
+            <div id="recommendations">
+                <div class="state-message">
+                    <strong>No tracks loaded</strong>
+                    Select your profile above and click Get Recommendations
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTIST SECTION -->
+        <section id="artist-section" class="artist-section">
+            <img class="artist-img" src="/assets/all-or-nothing.png" alt="Jay Sean" onerror="this.style.background='#1c1c1c'; this.style.minHeight='420px'">
+            <div class="artist-text">
+                <p class="artist-eyebrow">The Artist</p>
+                <h2 class="artist-name">Jay Sean</h2>
+                <p class="artist-bio">
+                    Born Kamaljit Singh Jhooti in London, Jay Sean became the first British South Asian artist to reach #1 on the US Billboard Hot 100 with <em>Down</em>. From garage roots to global pop, his music bridges cultures, genres, and generations.
+                </p>
+                <div class="artist-stats">
+                    <div class="stat">
+                        <div class="stat-num">#1</div>
+                        <div class="stat-label">US Billboard</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-num">12</div>
+                        <div class="stat-label">Tracks</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-num">3</div>
+                        <div class="stat-label">Active Flags</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">Jay Sean</div>
+        <span class="footer-note">Feature flags and experiments powered by</span>
+        <span class="ld-badge">LaunchDarkly</span>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

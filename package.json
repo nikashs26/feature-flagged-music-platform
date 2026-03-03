@@ -1,0 +1,32 @@
+{
+  "name": "feature-flagged-music-platform",
+  "version": "1.0.0",
+  "description": "A music platform with LaunchDarkly feature flags and experiments",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "react-scripts build",
+    "start:react": "react-scripts start"
+  },
+  "keywords": [
+    "music",
+    "launchdarkly",
+    "feature-flags"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "launchdarkly-node-server-sdk": "^8.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "launchdarkly-react-client-sdk": "^3.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "react-scripts": "^5.0.1"
+  }
+}

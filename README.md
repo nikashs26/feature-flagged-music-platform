@@ -1,0 +1,3 @@
+Jay Sean Feature-Flagged Platform
+
+A music platform built with Node.js and Express that demonstrates LaunchDarkly feature flags and experiments. This project showcases how to use LaunchDarkly to control feature rollouts and run A/B tests in a scalable application. You can test out 3 main concepts through flagging and experimentation: a curated set of Jay Sean songs hand-picked by yours truly (my own favorites) vs. an objective popularity-based Jay Sean song list, a dark mode vs. light mode, and an A/B testing experiment where users either receive a set of content-based song selection or collaborative song selection, just based on bucketing.
